@@ -310,7 +310,8 @@ export function legalStatusLine(): string {
 
 /** The second half of legalStatusLine: only whether, and how, it is registered. */
 export function registrationLine(): string {
-  if (!isRegistered()) return "Its registration is in progress.";
+  if (!isRegistered())
+    return "The trust is in place, and its registration is in progress.";
   return `It is registered under registration number ${site.legal.registrationNumber}, dated ${site.legal.registrationDate}.`;
 }
 
