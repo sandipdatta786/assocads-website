@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { LegalPage, type LegalSection } from "@/components/legal/LegalPage";
-import { Placeholder } from "@/components/ui/Callout";
 import { site } from "@/config/site";
 import { formIds } from "@/lib/enquiries";
 import { legalDates } from "@/lib/legal";
@@ -277,9 +276,6 @@ export default function Page() {
       effective={legalDates.codeOfConduct}
       effectiveLabel="Drafted on"
       reviewTitle="Draft for adoption by the Board"
-      reviewNote={
-        <Placeholder needed="the Board of Trustees must adopt this Code of Conduct, and the trust's legal advisor review it, before membership applications open" />
-      }
       sections={sections}
     />
   );

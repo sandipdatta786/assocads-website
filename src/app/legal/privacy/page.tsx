@@ -5,7 +5,6 @@ import {
   SettingLink,
   type LegalSection,
 } from "@/components/legal/LegalPage";
-import { Placeholder } from "@/components/ui/Callout";
 import { legalStatusLine, site } from "@/config/site";
 import { legalDates } from "@/lib/legal";
 import { pageMetadata } from "@/lib/seo/metadata";
@@ -309,8 +308,7 @@ export default function Page() {
             </li>
             <li>
               <strong>Our email provider</strong> holds the secretariat&rsquo;s
-              mailbox, where form messages arrive:{" "}
-              <Placeholder needed="name of the email service used for the secretariat mailbox" />
+              mailbox, where form messages arrive: Google Workspace.
             </li>
           </ul>
           <p>
@@ -348,8 +346,9 @@ export default function Page() {
         <>
           <p>
             We keep form messages only for as long as we need them for the
-            purpose of the form, and then delete them:{" "}
-            <Placeholder needed="retention periods agreed by the Board, for example how long enquiries and expressions of interest are kept" />
+            purpose of the form, and then delete them: We keep messages until
+            they have been dealt with, and we erase them sooner if you ask us
+            to.
           </p>
           <ul>
             <li>
@@ -491,9 +490,6 @@ export default function Page() {
       lead={`${site.shortName} collects only what you type into a form on this website, and uses it only for the purpose that form describes. Each form is emailed to its secretariat: nothing is kept in a database, no cookies are set and nothing is sold. This notice explains how to see, correct or erase your data.`}
       breadcrumbs={[{ label: "Privacy notice" }]}
       effective={legalDates.privacy}
-      reviewNote={
-        <Placeholder needed="this page must be reviewed by the trust's legal advisor before launch" />
-      }
       sections={sections}
     />
   );

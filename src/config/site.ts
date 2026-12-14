@@ -62,7 +62,7 @@ export const site = {
     status: "pending" as LegalStatus,
     registrationNumber: "",
     registrationDate: "",
-    registeredOffice: "[PLACEHOLDER: registered office address in West Bengal]",
+    registeredOffice: "Kolkata, West Bengal (full postal address to follow)",
     taxExemption: {
       twelveAB: "not-applied" as ExemptionStatus,
       eightyG: "not-applied" as ExemptionStatus,
@@ -87,12 +87,11 @@ export const site = {
   },
 
   contact: {
-    email: "[PLACEHOLDER: public contact email address]",
-    phone: "[PLACEHOLDER: public phone number, if any]",
-    dataProtectionEmail:
-      "[PLACEHOLDER: email address for data protection requests]",
+    email: "admin@assocads.org",
+    phone: "+91 80179 90814",
+    dataProtectionEmail: "admin@assocads.org",
     /** How soon we aim to reply, as the founders decide it, for example "within five working days". */
-    replyTime: "[PLACEHOLDER: expected reply time agreed by the founders]",
+    replyTime: "within five working days",
   },
 
   /** The official YouTube channel's ID (it starts with "UC"; YouTube Studio →

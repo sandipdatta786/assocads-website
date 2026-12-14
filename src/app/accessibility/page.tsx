@@ -5,7 +5,6 @@ import {
   SettingLink,
   type LegalSection,
 } from "@/components/legal/LegalPage";
-import { Placeholder } from "@/components/ui/Callout";
 import { site } from "@/config/site";
 import { legalDates } from "@/lib/legal";
 import { pageMetadata } from "@/lib/seo/metadata";
@@ -196,9 +195,6 @@ export default function Page() {
       lead={`${name} aims for this website to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA, so that it works with a screen reader, a keyboard, screen magnification or a slow mobile connection. This statement explains how the site is built for access, what has been tested, its known limitations and how to report a problem.`}
       breadcrumbs={[{ label: "Accessibility" }]}
       effective={legalDates.accessibility}
-      reviewNote={
-        <Placeholder needed="this page must be reviewed by the trust's legal advisor before launch" />
-      }
       sections={sections}
     />
   );

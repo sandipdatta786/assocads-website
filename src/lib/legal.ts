@@ -3,9 +3,9 @@
  * wording changes, so that readers can see which version applies.
  */
 export const legalDates = {
-  privacy: "2026-11-28",
-  terms: "2026-11-23",
-  disclaimer: "2026-11-23",
-  accessibility: "2026-11-24",
-  codeOfConduct: "2026-11-26",
+  privacy: "2026-12-15",
+  terms: "2026-12-15",
+  disclaimer: "2026-12-15",
+  accessibility: "2026-12-15",
+  codeOfConduct: "2026-12-15",
 } as const;
