@@ -13,7 +13,6 @@ import {
 import { CallToAction } from "@/components/sections/CallToAction";
 import { PageHeader } from "@/components/sections/PageHeader";
 import { SectionIntro } from "@/components/sections/SectionIntro";
-import { WithPlaceholders } from "@/components/ui/WithPlaceholders";
 import { Callout } from "@/components/ui/Callout";
 import { Container } from "@/components/ui/Container";
 import { Icon } from "@/components/ui/Icon";
@@ -200,7 +199,7 @@ export default async function Page() {
             </ol>
           ) : (
             <div className="rounded-l border border-line bg-cloud p-8 text-body text-slate-600">
-              <WithPlaceholders text="No milestones have been confirmed yet. [PLACEHOLDER: dated milestones confirmed by the founders, for example the date the trust deed was signed and the date of the first public launch]" />
+              <p>No further milestones have been confirmed yet.</p>
             </div>
           )}
         </Container>

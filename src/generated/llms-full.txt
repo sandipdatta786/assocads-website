@@ -124,6 +124,8 @@ Legal status: ASSOCADS is a not-for-profit public charitable trust established i
 
 Founded: ASSOCADS was established in Kolkata, West Bengal, India, in 2026.
 
+Based in: Kolkata, West Bengal, India. Registered office: Kolkata, West Bengal (full postal address to follow)
+
 Scope: Across India, beginning with West Bengal. It aims to build a collaborative ecosystem that connects students, professionals, academia, industry, startups and government in AI, Data Science and Analytics across India, beginning with West Bengal.
 
 Founder Trustees: The first Board of Trustees of ASSOCADS has seven Founder Trustees, who serve without payment. The Board has elected its office bearers: Rahul Bhattacharya (President), Abhijit Pal (Vice-President), Prasun Nandy (Vice-President), Amit Kumar Das (General Secretary), Sandip Datta (Joint Secretary), Sayan Guha (Joint Secretary), Biswajit Chaki (Treasurer). Five founder members serve on its sub-committees but are not on the Board. See the trustees
@@ -135,6 +137,8 @@ Programme areas: Eight areas of work: training and certification, events and com
 Tax deductions: Not at present. ASSOCADS intends to apply for registration under sections 12AB and 80G of the Income Tax Act after the trust is registered. Until 80G approval is granted, donations do not qualify for a tax deduction.
 
 Foreign contributions: No. ASSOCADS cannot accept foreign contributions until it holds registration or prior permission under the Foreign Contribution (Regulation) Act, 2010.
+
+Contact: Email: admin@assocads.org. Use the contact page
 
 Not affiliated with: No. ASSOCADS is an independent public charitable trust. It is not affiliated with, and does not speak for, the Association of Data Scientists (ADaSci), the Artificial Intelligence Association of India, the Analytics Society of India, NASSCOM, IAMAI or the Data Security Council of India (DSCI). It has no partners, members or supporters among these organisations, and their names appear here only to avoid confusion.
 

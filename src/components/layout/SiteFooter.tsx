@@ -36,7 +36,7 @@ function ContactValue({ value, href }: { value: string; href: string }) {
   return (
     <a
       href={href}
-      className="underline-offset-4 hover:text-paper hover:underline"
+      className="inline-flex min-h-11 items-center underline-offset-4 hover:text-paper hover:underline"
     >
       {value}
     </a>

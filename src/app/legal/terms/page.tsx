@@ -5,7 +5,6 @@ import {
   SettingLink,
   type LegalSection,
 } from "@/components/legal/LegalPage";
-import { Placeholder } from "@/components/ui/Callout";
 import { legalStatusLine, site } from "@/config/site";
 import { legalDates } from "@/lib/legal";
 import { pageMetadata } from "@/lib/seo/metadata";
@@ -199,9 +198,6 @@ export default function Page() {
       lead={`These terms apply to everyone who uses the ${name} website, which is run by the ${site.name}. By using the website you accept them. They cover acceptable use, who owns the content and how you may reuse it, links to other websites, the limits of our responsibility and the law that applies.`}
       breadcrumbs={[{ label: "Terms of use" }]}
       effective={legalDates.terms}
-      reviewNote={
-        <Placeholder needed="this page must be reviewed by the trust's legal advisor before launch" />
-      }
       sections={sections}
     />
   );
