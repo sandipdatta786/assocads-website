@@ -126,7 +126,7 @@ Founded: ASSOCADS was established in Kolkata, West Bengal, India, in 2026.
 
 Scope: Across India, beginning with West Bengal. It aims to build a collaborative ecosystem that connects students, professionals, academia, industry, startups and government in AI, Data Science and Analytics across India, beginning with West Bengal.
 
-Founder Trustees: The first Board of Trustees of ASSOCADS has seven Founder Trustees, who serve without payment. The Board has elected its office bearers: Rahul Bhattacharya (President), Abhijit Pal (Vice-President), Prasun Nandy (Vice-President), Amit Kumar Das (General Secretary), Sandip Datta (Joint Secretary), Sayan Guha (Joint Secretary), Biswajeet Chaki (Treasurer). Five founder members serve on its sub-committees but are not on the Board. See the trustees
+Founder Trustees: The first Board of Trustees of ASSOCADS has seven Founder Trustees, who serve without payment. The Board has elected its office bearers: Rahul Bhattacharya (President), Abhijit Pal (Vice-President), Prasun Nandy (Vice-President), Amit Kumar Das (General Secretary), Sandip Datta (Joint Secretary), Sayan Guha (Joint Secretary), Biswajit Chaki (Treasurer). Five founder members serve on its sub-committees but are not on the Board. See the trustees
 
 Membership: Eight individual and six organisational membership categories, approved by the Board in November 2026, from free Community membership upwards. Membership opens after registration. Honorary recognition, such as Fellow, is by invitation of the Board and is never bought. Categories and fees
 
@@ -616,7 +616,7 @@ General Secretary:: Amit Kumar Das
 
 Joint Secretaries:: Sandip Datta and Sayan Guha
 
-Treasurer:: Biswajeet Chaki
+Treasurer:: Biswajit Chaki
 
 ### Honorary trustees
 
@@ -742,7 +742,7 @@ All questions
 
 **Who runs ASSOCADS?**
 
-ASSOCADS is run by a Board of Trustees. The first Board has seven Founder Trustees, named on the Founder Trustees page. The Board has elected its office bearers: Rahul Bhattacharya is President, Abhijit Pal and Prasun Nandy are Vice-Presidents, Amit Kumar Das is General Secretary, Sandip Datta and Sayan Guha are Joint Secretaries, and Biswajeet Chaki is Treasurer. Five founder members work with the trustees on its sub-committees but are not on the Board.
+ASSOCADS is run by a Board of Trustees. The first Board has seven Founder Trustees, named on the Founder Trustees page. The Board has elected its office bearers: Rahul Bhattacharya is President, Abhijit Pal and Prasun Nandy are Vice-Presidents, Amit Kumar Das is General Secretary, Sandip Datta and Sayan Guha are Joint Secretaries, and Biswajit Chaki is Treasurer. Five founder members work with the trustees on its sub-committees but are not on the Board.
 
 **Are the trustees paid?**
 
@@ -813,17 +813,20 @@ Abhijit Pal has about 27 years of experience in technology consulting, covering 
 - Analytics and AI
 - AI in healthcare
 
-- PN
-
-Photo to be added
-
 ## Prasun Nandy
 
 Settlor and Founder Trustee
 
 Vice-President
 
-Profile to be added.
+Senior Partner and Key Client Relationship Leader, PwC
+
+Prasun Nandy is a Senior Partner and Key Client Relationship Leader at PwC and a technologist who works across enterprise consulting and applied research. Over 23 years he has led large programmes in data analytics, data engineering, machine learning and enterprise data integration. He leads research and development in agentic AI at PwC and is a Research Fellow at IIEST, Shibpur.
+
+- Data analytics and machine learning
+- Agentic AI
+- Data assurance and governance
+- Technology policy for eastern India
 
 - RB
 
@@ -852,7 +855,7 @@ Deb Kumar Majumder is a business and technology transformation leader with more 
 - Telecommunications
 - HR and talent transformation
 
-## Biswajeet Chaki
+## Biswajit Chaki
 
 Founder Trustee
 
@@ -912,21 +915,20 @@ Sudip Dasgupta is an enterprise technology leader and generative and agentic AI 
 - Enterprise architecture
 - Responsible AI
 
-- AB
-
-Photo to be added
-
 ## Agnimitra Biswas
 
 Founder Member
 
 Sub-committee: Strategic collaboration and policies
 
-Profile to be added.
+Chief Executive Officer, IDEAS, Technology Innovation Hub, Indian Statistical Institute, Kolkata
 
-- AC
+Agnimitra Biswas is a technology executive, management consultant, educator and deep-tech ecosystem builder with more than 30 years of experience across industry, academia and startup incubation. He is Chief Executive Officer of IDEAS, the Technology Innovation Hub of the Indian Statistical Institute, Kolkata. He spent two decades in technology consulting with PwC and IBM and has supported more than 30 early-stage deep-tech startups.
 
-Photo to be added
+- Deep-tech ecosystem building
+- Startup incubation
+- Technology consulting and digital transformation
+- Data-driven policy research
 
 ## Ayan Chakraborty
 
@@ -934,7 +936,14 @@ Founder Member
 
 Sub-committee: Membership
 
-Profile to be added.
+Co-Founder and Chief Executive Officer, XEqualTo Analytics; Co-Founder, Quper
+
+Ayan Chakraborty is a data solution architect and a Toptal top 3% data developer with more than 15 years of enterprise experience in data engineering, cloud data platforms and analytics. He is Co-Founder and CEO of XEqualTo Analytics, an India-based data engineering and AI consultancy, and Co-Founder of Quper, a Cloud FinOps and DataOps platform. He is a founder member of ASSOCADS.
+
+- Data engineering and cloud data platforms
+- Data architecture and migration
+- Cloud FinOps and DataOps
+- Data quality and governance
 
 ## Eshwar Boini
 
@@ -942,7 +951,14 @@ Founder Member
 
 Sub-committee: Membership
 
-Profile to be added.
+Co-Founder and Chief Operating Officer, XEqualTo Analytics; Co-Founder, Quper
+
+Eshwar Boini is a technology entrepreneur and hands-on data and AI leader with more than 10 years of experience in data engineering, data architecture, business intelligence and AI. He co-founded XEqualTo Analytics, a data, analytics and AI consultancy, and Quper, a Cloud FinOps and DataOps platform. He is a founder member of ASSOCADS and co-leads the design of its membership framework.
+
+- Data engineering and data architecture
+- Business intelligence and analytics
+- AI-enabled analytics
+- Databricks and Snowflake
 
 Questions
 
@@ -952,7 +968,7 @@ All questions
 
 **Who runs ASSOCADS?**
 
-ASSOCADS is run by a Board of Trustees. The first Board has seven Founder Trustees, named on the Founder Trustees page. The Board has elected its office bearers: Rahul Bhattacharya is President, Abhijit Pal and Prasun Nandy are Vice-Presidents, Amit Kumar Das is General Secretary, Sandip Datta and Sayan Guha are Joint Secretaries, and Biswajeet Chaki is Treasurer. Five founder members work with the trustees on its sub-committees but are not on the Board.
+ASSOCADS is run by a Board of Trustees. The first Board has seven Founder Trustees, named on the Founder Trustees page. The Board has elected its office bearers: Rahul Bhattacharya is President, Abhijit Pal and Prasun Nandy are Vice-Presidents, Amit Kumar Das is General Secretary, Sandip Datta and Sayan Guha are Joint Secretaries, and Biswajit Chaki is Treasurer. Five founder members work with the trustees on its sub-committees but are not on the Board.
 
 About
 
@@ -2361,7 +2377,7 @@ Link to this question
 
 **Who runs ASSOCADS?**
 
-ASSOCADS is run by a Board of Trustees. The first Board has seven Founder Trustees, named on the Founder Trustees page. The Board has elected its office bearers: Rahul Bhattacharya is President, Abhijit Pal and Prasun Nandy are Vice-Presidents, Amit Kumar Das is General Secretary, Sandip Datta and Sayan Guha are Joint Secretaries, and Biswajeet Chaki is Treasurer. Five founder members work with the trustees on its sub-committees but are not on the Board.
+ASSOCADS is run by a Board of Trustees. The first Board has seven Founder Trustees, named on the Founder Trustees page. The Board has elected its office bearers: Rahul Bhattacharya is President, Abhijit Pal and Prasun Nandy are Vice-Presidents, Amit Kumar Das is General Secretary, Sandip Datta and Sayan Guha are Joint Secretaries, and Biswajit Chaki is Treasurer. Five founder members work with the trustees on its sub-committees but are not on the Board.
 
 Link to this question
 
