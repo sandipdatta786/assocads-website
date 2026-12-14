@@ -271,7 +271,7 @@ In the order the Board has set. Supplied by the founders on 24 November 2026; fo
 | 3   | Prasun Nandy       | Settlor and Founder Trustee | Vice-President    |                                      |
 | 4   | Rahul Bhattacharya | Founder Trustee             | President         |                                      |
 | 5   | Deb Kumar Majumder | Founder Trustee             |                   | Strategic collaboration and policies |
-| 6   | Biswajeet Chaki    | Founder Trustee             | Treasurer         | Branding and communication           |
+| 6   | Biswajit Chaki    | Founder Trustee             | Treasurer         | Branding and communication           |
 | 7   | Sandip Datta       | Founder Trustee             | Joint Secretary   | Branding and communication           |
 | 8   | Sayan Guha         | Founder Member              | Joint Secretary   | Branding and communication           |
 | 9   | Sudip Dasgupta     | Founder Member              |                   | Branding and communication           |
