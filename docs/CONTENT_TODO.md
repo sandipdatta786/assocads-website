@@ -44,15 +44,15 @@ Send each trustee the form in `docs/TRUSTEE_PROFILE_TEMPLATE.md`. Each still nee
 
 - [ ] Amit Kumar Das · LinkedIn needed; profile added 24 November 2026; photo replaced 14 December 2026 (800 px square)
 - [ ] Abhijit Pal · LinkedIn needed; profile, photo and consent received 24 November 2026; photo replaced 14 December 2026
-- [ ] Prasun Nandy · LinkedIn needed; profile and photo received 14 December 2026; written consent to publish to be confirmed
+- [ ] Prasun Nandy · LinkedIn needed; profile and photo received 14 December 2026; consent to publish received from the member (15 December 2026)
 - [ ] Sudip Dasgupta · LinkedIn needed; profile, photo and consent received 24 November 2026
 - [ ] Rahul Bhattacharya · role, organisation, biography, expertise and LinkedIn needed; photo and consent needed
 - [ ] Biswajit Chaki · role, organisation, biography, expertise and LinkedIn needed; photo and consent received 24 November 2026; photo replaced 14 December 2026
 - [ ] Sayan Guha · role, organisation, biography, expertise and LinkedIn needed; photo replaced 14 December 2026
 - [ ] Deb Kumar Majumder · LinkedIn needed; profile added 24 November 2026; photo replaced 14 December 2026
 - [x] Sandip Datta · profile, LinkedIn and photo received; profile added 25 November 2026 from his resume
-- [ ] Agnimitra Biswas · LinkedIn needed; profile and photo received 14 December 2026; written consent to publish to be confirmed
-- [ ] Ayan Chakraborty · LinkedIn needed; profile and photo received 14 December 2026; written consent to publish to be confirmed
+- [ ] Agnimitra Biswas · LinkedIn needed; profile and photo received 14 December 2026; consent to publish received from the member (15 December 2026)
+- [ ] Ayan Chakraborty · LinkedIn needed; profile and photo received 14 December 2026; consent to publish received from the member (15 December 2026)
 - [ ] Eshwar Boini · LinkedIn needed; profile and photo received 14 December 2026
 
 ### Documents: `content/documents.json`
