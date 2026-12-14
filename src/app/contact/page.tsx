@@ -28,7 +28,7 @@ export const metadata: Metadata = pageMetadata({
 const FORM_ID = formIds.contact;
 
 const linkClass =
-  "inline-block py-1.5 font-medium break-words text-indigo underline underline-offset-4";
+  "inline-block py-2.5 leading-6 font-medium break-words text-indigo underline underline-offset-4";
 
 /** A setting shown as a link, or as a visible placeholder while it is missing. */
 function setting(value: string, href?: (v: string) => string): ReactNode {
