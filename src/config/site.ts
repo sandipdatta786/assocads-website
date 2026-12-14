@@ -87,8 +87,8 @@ export const site = {
   },
 
   contact: {
-    email: "[PLACEHOLDER: public contact email address]",
-    phone: "[PLACEHOLDER: public phone number, if any]",
+    email: "admin@assocads.org",
+    phone: "+91 80179 90814",
     dataProtectionEmail:
       "[PLACEHOLDER: email address for data protection requests]",
     /** How soon we aim to reply, as the founders decide it, for example "within five working days". */

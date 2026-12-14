@@ -136,6 +136,8 @@ Tax deductions: Not at present. ASSOCADS intends to apply for registration under
 
 Foreign contributions: No. ASSOCADS cannot accept foreign contributions until it holds registration or prior permission under the Foreign Contribution (Regulation) Act, 2010.
 
+Contact: Email: admin@assocads.org. Use the contact page
+
 Not affiliated with: No. ASSOCADS is an independent public charitable trust. It is not affiliated with, and does not speak for, the Association of Data Scientists (ADaSci), the Artificial Intelligence Association of India, the Analytics Society of India, NASSCOM, IAMAI or the Data Security Council of India (DSCI). It has no partners, members or supporters among these organisations, and their names appear here only to avoid confusion.
 
 Questions

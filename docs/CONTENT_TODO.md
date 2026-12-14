@@ -31,8 +31,8 @@ Run `pnpm content:check` for the current list with line numbers. Add one line he
 ### Organisation settings: `src/config/site.ts`
 
 - [ ] `src/config/site.ts` · registered office address in West Bengal (`legal.registeredOffice`)
-- [ ] `src/config/site.ts` · public contact email address (`contact.email`)
-- [ ] `src/config/site.ts` · public phone number, if any (`contact.phone`)
+- [x] `src/config/site.ts` · public contact email address (`contact.email`): admin@assocads.org, given 15 December 2026
+- [x] `src/config/site.ts` · public phone number, if any (`contact.phone`): +91 80179 90814, given 15 December 2026; check the country code
 - [ ] `src/config/site.ts` · email address for data protection requests (`contact.dataProtectionEmail`)
 - [ ] `src/config/site.ts` · expected reply time agreed by the founders, shown on /contact (`contact.replyTime`)
 - [ ] `src/config/site.ts` · official social profile links, currently empty and so not shown (`social`)
