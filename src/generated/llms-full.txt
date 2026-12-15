@@ -867,7 +867,14 @@ Treasurer
 
 Sub-committee: Branding and communication
 
-Profile to be added.
+Independent Consultant, Formerly Ericsson Global and Tech Mahindra
+
+Biswajit Chaki has more than 35 years of experience in the IT industry as a technology consultant, solution architect and programme manager. He has led global, mission-critical projects in telecom, manufacturing, finance and engineering. Over two decades at Ericsson Global and Tech Mahindra, he delivered large-scale digital transformation programmes, with expertise in AI, data science, cloud and automation.
+
+- AI and data science
+- BI and analytics
+- Cloud computing and IoT
+- Enterprise architecture
 
 ## Sandip Datta
 
@@ -902,7 +909,14 @@ Joint Secretary
 
 Sub-committee: Branding and communication
 
-Profile to be added.
+Director, Global AI Platform (Strategy and Solutions), Capgemini
+
+Sayan Guha is an AI and technology leader with nearly two decades of experience helping organisations use data, artificial intelligence and digital technology. As a Director in Artificial Intelligence, he designs and delivers enterprise AI solutions in generative and agentic AI, data and cloud platforms, and AI governance. He holds an M.Tech in Artificial Intelligence and Machine Learning from BITS Pilani.
+
+- Generative and agentic AI
+- Data and cloud platforms
+- AI governance
+- Intelligent automation
 
 ## Sudip Dasgupta
 

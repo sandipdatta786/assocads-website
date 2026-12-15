@@ -47,8 +47,8 @@ Send each trustee the form in `docs/TRUSTEE_PROFILE_TEMPLATE.md`. Each still nee
 - [ ] Prasun Nandy · LinkedIn needed; profile and photo received 14 December 2026; consent to publish received from the member (15 December 2026)
 - [ ] Sudip Dasgupta · LinkedIn needed; profile, photo and consent received 24 November 2026
 - [ ] Rahul Bhattacharya · role, organisation, biography, expertise and LinkedIn needed; photo and consent needed
-- [ ] Biswajit Chaki · role, organisation, biography, expertise and LinkedIn needed; photo and consent received 24 November 2026; photo replaced 14 December 2026
-- [ ] Sayan Guha · role, organisation, biography, expertise and LinkedIn needed; photo replaced 14 December 2026
+- [ ] Biswajit Chaki · LinkedIn needed; profile, photo and consent received (form of 15 December 2026; photo replaced 14 December 2026)
+- [ ] Sayan Guha · LinkedIn needed; profile and photo received 15 December 2026 (from the founder member form)
 - [ ] Deb Kumar Majumder · LinkedIn needed; profile added 24 November 2026; photo replaced 14 December 2026
 - [x] Sandip Datta · profile, LinkedIn and photo received; profile added 25 November 2026 from his resume
 - [ ] Agnimitra Biswas · LinkedIn needed; profile and photo received 14 December 2026; consent to publish received from the member (15 December 2026)
