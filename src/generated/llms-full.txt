@@ -787,6 +787,21 @@ About
 
 The first Board of Trustees of ASSOCADS has seven Founder Trustees. Three of them are also Settlors, the people who created the trust. They serve in an honorary capacity, without payment. The Board has elected its office bearers, shown on each card with the sub-committees each person serves on.
 
+## Abhijit Pal
+
+Settlor and Founder Trustee
+
+Vice-President
+
+Director and Chief of Strategy, Growth and Innovation, XEqualTo Analytics
+
+Abhijit Pal has about 27 years of experience in technology consulting, covering IT and digital strategy, implementation and value realisation for clients in India and abroad, across government, retail, healthcare, education, telecommunications and manufacturing. He now leads strategy at an Indian data, analytics and AI company, mentors startups and students, and is an honorary adviser to the IT Committee of the Bengal Chamber of Commerce and Industry. He graduated in Electronics and Instrumentation Engineering from Jadavpur University.
+
+- Technology and digital strategy
+- Enterprise architecture
+- Analytics and AI
+- AI in healthcare
+
 ## Amit Kumar Das
 
 Settlor and Founder Trustee
@@ -802,20 +817,37 @@ Dr Amit Kumar Das has worked in data science in industry and in academic researc
 - Deep learning
 - Big data
 
-## Abhijit Pal
+## Biswajit Chaki
 
-Settlor and Founder Trustee
+Founder Trustee
 
-Vice-President
+Treasurer
 
-Director and Chief of Strategy, Growth and Innovation, XEqualTo Analytics
+Sub-committee: Branding and communication
 
-Abhijit Pal has about 27 years of experience in technology consulting, covering IT and digital strategy, implementation and value realisation for clients in India and abroad, across government, retail, healthcare, education, telecommunications and manufacturing. He now leads strategy at an Indian data, analytics and AI company, mentors startups and students, and is an honorary adviser to the IT Committee of the Bengal Chamber of Commerce and Industry. He graduated in Electronics and Instrumentation Engineering from Jadavpur University.
+Independent Consultant, Formerly Ericsson Global and Tech Mahindra
 
-- Technology and digital strategy
+Biswajit Chaki has more than 35 years of experience in the IT industry as a technology consultant, solution architect and programme manager. He has led global, mission-critical projects in telecom, manufacturing, finance and engineering. Over two decades at Ericsson Global and Tech Mahindra, he delivered large-scale digital transformation programmes, with expertise in AI, data science, cloud and automation.
+
+- AI and data science
+- BI and analytics
+- Cloud computing and IoT
 - Enterprise architecture
-- Analytics and AI
-- AI in healthcare
+
+## Deb Kumar Majumder
+
+Founder Trustee
+
+Sub-committee: Strategic collaboration and policies
+
+Former Partner, IBM Consulting
+
+Deb Kumar Majumder is a business and technology transformation leader with more than 30 years at PwC and IBM in management consulting, technology leadership and global delivery. At IBM he led service lines in cybersecurity, data and technology, and HR and talent transformation, each spread across several countries. He speaks often on data and AI, cybersecurity and the future of work, and is a member of the IT Committee of the Bengal Chamber of Commerce and Industry.
+
+- Cybersecurity and digital trust
+- Data, AI and emerging technologies
+- Telecommunications
+- HR and talent transformation
 
 ## Prasun Nandy
 
@@ -844,38 +876,6 @@ President
 
 Profile to be added.
 
-## Deb Kumar Majumder
-
-Founder Trustee
-
-Sub-committee: Strategic collaboration and policies
-
-Former Partner, IBM Consulting
-
-Deb Kumar Majumder is a business and technology transformation leader with more than 30 years at PwC and IBM in management consulting, technology leadership and global delivery. At IBM he led service lines in cybersecurity, data and technology, and HR and talent transformation, each spread across several countries. He speaks often on data and AI, cybersecurity and the future of work, and is a member of the IT Committee of the Bengal Chamber of Commerce and Industry.
-
-- Cybersecurity and digital trust
-- Data, AI and emerging technologies
-- Telecommunications
-- HR and talent transformation
-
-## Biswajit Chaki
-
-Founder Trustee
-
-Treasurer
-
-Sub-committee: Branding and communication
-
-Independent Consultant, Formerly Ericsson Global and Tech Mahindra
-
-Biswajit Chaki has more than 35 years of experience in the IT industry as a technology consultant, solution architect and programme manager. He has led global, mission-critical projects in telecom, manufacturing, finance and engineering. Over two decades at Ericsson Global and Tech Mahindra, he delivered large-scale digital transformation programmes, with expertise in AI, data science, cloud and automation.
-
-- AI and data science
-- BI and analytics
-- Cloud computing and IoT
-- Enterprise architecture
-
 ## Sandip Datta
 
 Founder Trustee
@@ -900,38 +900,6 @@ Founder members
 ## Five founder members
 
 Founder members work with the trustees on the sub-committees shown on each card. They are not members of the Board of Trustees.
-
-## Sayan Guha
-
-Founder Member
-
-Joint Secretary
-
-Sub-committee: Branding and communication
-
-Director, Global AI Platform (Strategy and Solutions), Capgemini
-
-Sayan Guha is an AI and technology leader with nearly two decades of experience helping organisations use data, artificial intelligence and digital technology. As a Director in Artificial Intelligence, he designs and delivers enterprise AI solutions in generative and agentic AI, data and cloud platforms, and AI governance. He holds an M.Tech in Artificial Intelligence and Machine Learning from BITS Pilani.
-
-- Generative and agentic AI
-- Data and cloud platforms
-- AI governance
-- Intelligent automation
-
-## Sudip Dasgupta
-
-Founder Member
-
-Sub-committee: Branding and communication
-
-Enterprise AI leader, Cognizant
-
-Sudip Dasgupta is an enterprise technology leader and generative and agentic AI architect with more than 26 years of experience, much of it leading large technology programmes for Fortune 500 organisations. At Cognizant he leads enterprise AI work focused on agentic AI, cognitive platforms and responsible AI adoption: taking AI from experiments to systems that are secure, governed and useful. He holds AI-related patents and has published research and books.
-
-- Generative AI
-- Agentic AI
-- Enterprise architecture
-- Responsible AI
 
 ## Agnimitra Biswas
 
@@ -977,6 +945,38 @@ Eshwar Boini is a technology entrepreneur and hands-on data and AI leader with m
 - Business intelligence and analytics
 - AI-enabled analytics
 - Databricks and Snowflake
+
+## Sayan Guha
+
+Founder Member
+
+Joint Secretary
+
+Sub-committee: Branding and communication
+
+Director, Global AI Platform (Strategy and Solutions), Capgemini
+
+Sayan Guha is an AI and technology leader with nearly two decades of experience helping organisations use data, artificial intelligence and digital technology. As a Director in Artificial Intelligence, he designs and delivers enterprise AI solutions in generative and agentic AI, data and cloud platforms, and AI governance. He holds an M.Tech in Artificial Intelligence and Machine Learning from BITS Pilani.
+
+- Generative and agentic AI
+- Data and cloud platforms
+- AI governance
+- Intelligent automation
+
+## Sudip Dasgupta
+
+Founder Member
+
+Sub-committee: Branding and communication
+
+Enterprise AI leader, Cognizant
+
+Sudip Dasgupta is an enterprise technology leader and generative and agentic AI architect with more than 26 years of experience, much of it leading large technology programmes for Fortune 500 organisations. At Cognizant he leads enterprise AI work focused on agentic AI, cognitive platforms and responsible AI adoption: taking AI from experiments to systems that are secure, governed and useful. He holds AI-related patents and has published research and books.
+
+- Generative AI
+- Agentic AI
+- Enterprise architecture
+- Responsible AI
 
 Questions
 
