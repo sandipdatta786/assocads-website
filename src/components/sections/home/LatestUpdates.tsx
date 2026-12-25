@@ -218,8 +218,7 @@ function NothingYet() {
       }
     >
       <p>
-        We plan to announce our first programme calendar after the trust is
-        registered. Upcoming events, news, videos, podcasts and highlights from
+        We plan to announce our first programme calendar in due course. Upcoming events, news, videos, podcasts and highlights from
         past events will appear here. Register your interest and we will let you
         know.
       </p>

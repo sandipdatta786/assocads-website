@@ -139,7 +139,7 @@ export default function Page() {
         eyebrow="Membership"
         title="Membership"
         updated={site.updated.membership}
-        lead={`Membership of ${site.shortName}, the ${site.name}, is for individuals and organisations: students, academics, professionals, independents, institutions, startups, companies and public bodies. The Board approved these categories and fees in ${m.approved}. Membership opens after the trust is registered.`}
+        lead={`Membership of ${site.shortName}, the ${site.name}, is for individuals and organisations: students, academics, professionals, independents, institutions, startups, companies and public bodies. The Board approved these categories and fees in ${m.approved}. Membership opening dates will be announced.`}
         actions={
           <ButtonLink href={site.joinLink.href} size="large">
             Register your interest
@@ -151,7 +151,7 @@ export default function Page() {
       <Container className="-mt-4 pb-14 lg:-mt-8 lg:pb-20">
         <Callout
           variant="status"
-          title="Membership opens after registration"
+          title="Membership opening dates will be announced"
           className="max-w-3xl"
         >
           <p>
@@ -429,7 +429,7 @@ export default function Page() {
 
       <CallToAction
         title="Be among the first members"
-        text="Membership opens after registration. Register your interest now and we will write to you when applications open. The first 500 individuals and 25 organisations get 30% off."
+        text="Membership opening dates will be announced. Register your interest now and we will write to you when applications open. The first 500 individuals and 25 organisations get 30% off."
         secondary={{ label: "Partner with us", href: "/partner" }}
       />
     </>

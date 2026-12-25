@@ -72,7 +72,7 @@ export default function TrusteesPage() {
             They serve in an honorary capacity, without payment.{" "}
             {site.governance.officeBearersElected
               ? "The Board has elected its office bearers, shown on each card with the sub-committees each person serves on."
-              : "Office bearers will be elected at the Board's first meeting after registration, so no trustee holds a title yet."}
+              : "Office bearers will be elected at the Board's first meeting, so no trustee holds a title yet."}
           </>
         }
         breadcrumbs={[

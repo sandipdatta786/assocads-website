@@ -258,7 +258,7 @@ export default function GovernancePage() {
               {!elected && (
                 <p className="text-body text-slate-600">
                   The first office bearers will be elected at the first Board
-                  meeting after registration. Until then, no trustee holds a
+                  meeting. Until then, no trustee holds a
                   title.
                 </p>
               )}

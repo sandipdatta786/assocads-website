@@ -24,7 +24,7 @@ export function TrusteesPreview() {
           id="trustees-heading"
           eyebrow="Founder Trustees"
           title={`The people behind ${site.shortName}`}
-          lead={`${count[0].toUpperCase()}${count.slice(1)} Founder Trustees form the first Board of Trustees and serve without payment.${site.governance.officeBearersElected ? " The Board has elected its office bearers." : " Office bearers will be elected at the Board's first meeting after registration."}${founderMembers.length > 0 ? ` ${others[0].toUpperCase()}${others.slice(1)} founder members work with them on its sub-committees.` : ""}`}
+          lead={`${count[0].toUpperCase()}${count.slice(1)} Founder Trustees form the first Board of Trustees and serve without payment.${site.governance.officeBearersElected ? " The Board has elected its office bearers." : " Office bearers will be elected at the Board's first meeting."}${founderMembers.length > 0 ? ` ${others[0].toUpperCase()}${others.slice(1)} founder members work with them on its sub-committees.` : ""}`}
           action={<TextLink href="/about/trustees">Meet the trustees</TextLink>}
         />
         {/* Phones: small tiles, three to a row (two below 360px, where a long

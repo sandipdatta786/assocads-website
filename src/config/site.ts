@@ -59,9 +59,9 @@ export const site = {
   location: { ...LOCATION, full: PLACE },
 
   legal: {
-    status: "pending" as LegalStatus,
-    registrationNumber: "",
-    registrationDate: "",
+    status: "registered" as LegalStatus,
+    registrationNumber: "160500373/2026",
+    registrationDate: "2026-12-09",
     registeredOffice:
       "83, Shyama Prasad Mukherjee Road, Devi Market, 5th Floor, Kolkata 700026, West Bengal",
     taxExemption: {
@@ -308,11 +308,21 @@ export function legalStatusLine(): string {
   return `${base} ${registrationLine()}`;
 }
 
+/** Turns an ISO date (2026-12-09) into a reader-facing one (9 December 2026). */
+function formatLongDate(iso: string): string {
+  return new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+}
+
 /** The second half of legalStatusLine: only whether, and how, it is registered. */
 export function registrationLine(): string {
   if (!isRegistered())
     return "The trust is in place, and its registration is in progress.";
-  return `It is registered under registration number ${site.legal.registrationNumber}, dated ${site.legal.registrationDate}.`;
+  return `It is registered under registration number ${site.legal.registrationNumber}, dated ${formatLongDate(site.legal.registrationDate)}.`;
 }
 
 /** A short label for badges and footers. */
@@ -335,7 +345,7 @@ export function taxStatusLine(): string {
   if (canMentionTaxExemption("eightyG")) {
     return `Yes. ${site.shortName} holds approval under section 80G of the Income Tax Act, so eligible donations made in India qualify for a deduction. A receipt is issued for every donation.`;
   }
-  return `Not at present. ${site.shortName} intends to apply for registration under sections 12AB and 80G of the Income Tax Act after the trust is registered. Until 80G approval is granted, donations do not qualify for a tax deduction.`;
+  return `Not at present. ${site.shortName} intends to apply for registration under sections 12AB and 80G of the Income Tax Act. Until 80G approval is granted, donations do not qualify for a tax deduction.`;
 }
 
 /** The site's answer to "can you accept foreign donations?". */

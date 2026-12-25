@@ -29,7 +29,7 @@ export const themeOrder = [
 export const guideCtas = {
   membership: {
     title: "Learn and grow with others in AI and Data Science",
-    text: "ASSOCADS is a membership association for students, professionals and organisations. Membership opens after registration. Register your interest and we will tell you when it does.",
+    text: "ASSOCADS is a membership association for students, professionals and organisations. Membership opening dates will be announced. Register your interest and we will tell you when it opens.",
     primary: { label: "Register your interest", href: "/membership/apply" },
     secondary: { label: "How membership works", href: "/membership" },
   },

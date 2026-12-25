@@ -34,7 +34,7 @@ export default function ProgrammesPage() {
       <PageHeader
         eyebrow="Programmes"
         title="Programmes"
-        lead={`${site.shortName} groups the sixteen objects of its trust deed into ${count} programme areas, from training and research to responsible AI and policy. ${allPlanned ? "All of them are planned: each will begin after the trust is registered, and its page will say when." : "Each programme page says whether work has started."} Each page sets out what the programme aims to do and how it plans to work.`}
+        lead={`${site.shortName} groups the sixteen objects of its trust deed into ${count} programme areas, from training and research to responsible AI and policy. ${allPlanned ? "All of them are planned: each page will say when its programme begins." : "Each programme page says whether work has started."} Each page sets out what the programme aims to do and how it plans to work.`}
         breadcrumbs={[{ label: "Programmes" }]}
       />
 

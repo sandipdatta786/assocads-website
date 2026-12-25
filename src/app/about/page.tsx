@@ -126,7 +126,7 @@ export default function AboutPage() {
               Trustees serve without payment.{" "}
               {site.governance.officeBearersElected
                 ? "The Board has elected its office bearers, including a President, a General Secretary and a Treasurer."
-                : "The Board will elect its office bearers from among the trustees at its first meeting after registration."}
+                : "The Board will elect its office bearers from among the trustees at its first meeting."}
             </p>
           </div>
         </Container>

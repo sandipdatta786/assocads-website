@@ -36,7 +36,8 @@ Run `pnpm content:check` for the current list with line numbers. Add one line he
 - [ ] `src/config/site.ts` · email address for data protection requests (`contact.dataProtectionEmail`)
 - [ ] `src/config/site.ts` · expected reply time agreed by the founders, shown on /contact (`contact.replyTime`)
 - [ ] `src/config/site.ts` · official social profile links, currently empty and so not shown (`social`)
-- [ ] `src/config/site.ts` · registration number and date, then `legal.status: "registered"`. These are empty settings rather than placeholders, and the site keeps saying "registration in progress" until they are filled in.
+- [x] `src/config/site.ts` · registration number and date, and `legal.status: "registered"`. Taken from the trust deed's registration certificate (Book IV, registration No. 160500373/2026, dated 9 December 2026).
+- [ ] `public/documents/certificate-of-registration.pdf` · a copy of the registration certificate, for the Documents page (`content/documents.json`). Until it is supplied, that entry says it is pending.
 
 ### Founder Trustees: `content/trustees.json`
 
