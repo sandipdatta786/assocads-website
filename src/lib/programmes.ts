@@ -24,7 +24,7 @@ export function programmeLead(
     return `${p.title} is one of the ${numberWord(count)} programme areas of ${site.shortName}. It aims ${aim} ${programmeStatusText(p.status)}`;
   }
   const start = isRegistered()
-    ? "It has not started yet; this page will say when it begins."
-    : "It has not started yet, and will begin after the trust is registered.";
+    ? "It has not started yet. This page will say when it begins and how it will work."
+    : "It has not started yet, and will begin when the Board sets a start date.";
   return `${p.title} is one of the ${numberWord(count)} planned programme areas of ${site.shortName}. It aims ${aim} ${start}`;
 }

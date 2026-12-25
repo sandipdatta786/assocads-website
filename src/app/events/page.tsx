@@ -55,7 +55,7 @@ export default async function Page() {
               title={
                 isRegistered()
                   ? "Our first programme calendar will be announced soon"
-                  : "Our first programme calendar will be announced after registration"
+                  : "Our first programme calendar will be announced in due course"
               }
               actions={
                 <>

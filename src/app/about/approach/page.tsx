@@ -109,7 +109,7 @@ export default function Page() {
             className="mb-12 max-w-3xl lg:mb-16"
           >
             <p>
-              None of these has started. After registration, the Board will
+              None of these has started. The Board will
               weigh them, choose the most practical ones to begin with, and
               build on them step by step. Not everything will start at once.
             </p>

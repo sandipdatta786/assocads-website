@@ -307,7 +307,7 @@ export function RegisterInterestForm({
         backLabel="Register someone else"
         next={[
           "We have emailed you a short acknowledgement. If it has not arrived, look in your spam folder.",
-          "Membership opens after the trust is registered. We will write to you then.",
+          "Membership opening dates will be announced. We will write to you then.",
           "You can then apply in the category that suits you, at the fees on the membership page.",
           <>
             Until then, nothing more is needed from you. To change or erase your

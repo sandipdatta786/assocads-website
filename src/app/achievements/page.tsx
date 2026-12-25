@@ -43,7 +43,7 @@ const pending: Record<
 > = {
   members: {
     icon: Users,
-    text: "Membership opens after the trust is registered. Figures will appear here after that.",
+    text: "Membership opening dates will be announced. Figures will appear here as they are confirmed.",
   },
   trained: {
     icon: GraduationCap,

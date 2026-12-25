@@ -35,7 +35,7 @@ import { pageMetadata } from "@/lib/seo/metadata";
 export const metadata: Metadata = pageMetadata({
   title: "Support ASSOCADS",
   description:
-    "How you can help ASSOCADS now by volunteering, offering a venue, mentoring or pledging support, and what it can and cannot accept before registration.",
+    "How you can help ASSOCADS now by volunteering, offering a venue, mentoring or pledging support, and what it can and cannot accept at this stage.",
   path: "/support",
 });
 

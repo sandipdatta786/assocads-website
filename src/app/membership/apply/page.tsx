@@ -12,7 +12,7 @@ import { pageMetadata } from "@/lib/seo/metadata";
 export const metadata: Metadata = pageMetadata({
   title: "Register your interest in membership",
   description:
-    "Register your interest in ASSOCADS membership. Membership opens after registration, and we will write to you when applications open.",
+    "Register your interest in ASSOCADS membership. Membership opening dates will be announced, and we will write to you when applications open.",
   path: "/membership/apply",
 });
 
@@ -46,7 +46,7 @@ export default function Page() {
       <PageHeader
         eyebrow="Membership"
         title="Register your interest"
-        lead="Membership opens after the trust is registered. Tell us you would like to join, and we will write to you when applications open. Registering interest is not an application for membership, and you can ask us to erase your details at any time."
+        lead="Membership opening dates will be announced. Tell us you would like to join, and we will write to you when applications open. Registering interest is not an application for membership, and you can ask us to erase your details at any time."
         breadcrumbs={[
           { label: "Membership", href: "/membership" },
           { label: "Register your interest" },
@@ -79,7 +79,7 @@ export default function Page() {
               </li>
               <li>
                 It is not an application, and no fee is collected. Applications
-                open after the trust is registered.
+                open on dates the Board will announce.
               </li>
               <li>
                 We use your details only to contact you about membership, and to

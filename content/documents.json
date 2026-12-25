@@ -1,14 +1,14 @@
 [
   {
     "title": "Certificate of registration",
-    "description": "Proof that the trust is registered. Published once registration is complete.",
+    "description": "Proof that the trust deed is registered. Published once the founders supply a copy of the certificate.",
     "file": "/documents/certificate-of-registration.pdf",
     "category": "governance",
     "available": false
   },
   {
     "title": "Bye-laws",
-    "description": "The trust's rules, including membership and committees, adopted by the Board after registration.",
+    "description": "The trust's rules, including membership and committees, adopted by the Board.",
     "file": "/documents/bye-laws.pdf",
     "category": "governance",
     "available": false

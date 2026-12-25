@@ -96,12 +96,12 @@ export function keyFacts(): Fact[] {
     },
     {
       label: "Founder Trustees",
-      text: `The first Board of Trustees of ${site.shortName} has ${numberWord(trustees.length)} Founder Trustees, who serve without payment.${site.governance.officeBearersElected ? ` The Board has elected its office bearers: ${officeLine}.` : " Office bearers will be elected at the Board's first meeting after registration."}${founderMembers.length > 0 ? ` ${numberWord(founderMembers.length)[0].toUpperCase()}${numberWord(founderMembers.length).slice(1)} founder members serve on its sub-committees but are not on the Board.` : ""}`,
+      text: `The first Board of Trustees of ${site.shortName} has ${numberWord(trustees.length)} Founder Trustees, who serve without payment.${site.governance.officeBearersElected ? ` The Board has elected its office bearers: ${officeLine}.` : " Office bearers will be elected at the Board's first meeting."}${founderMembers.length > 0 ? ` ${numberWord(founderMembers.length)[0].toUpperCase()}${numberWord(founderMembers.length).slice(1)} founder members serve on its sub-committees but are not on the Board.` : ""}`,
       link: { href: "/about/trustees", label: "See the trustees" },
     },
     {
       label: "Membership",
-      text: `${capitalise(numberWord(membership.individual.length))} individual and ${numberWord(membership.organisation.length)} organisational membership categories, approved by the Board in ${membership.approved}, from free Community membership upwards. Membership opens after registration. Honorary recognition, such as Fellow, is by invitation of the Board and is never bought.`,
+      text: `${capitalise(numberWord(membership.individual.length))} individual and ${numberWord(membership.organisation.length)} organisational membership categories, approved by the Board in ${membership.approved}, from free Community membership upwards. Membership opening dates will be announced. Honorary recognition, such as Fellow, is by invitation of the Board and is never bought.`,
       link: { href: "/membership", label: "Categories and fees" },
     },
     {

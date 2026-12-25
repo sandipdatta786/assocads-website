@@ -108,7 +108,7 @@ export default async function AudiencePage({
             title="What you can expect"
           />
           <p className="-mt-4 mb-10 max-w-[34em] text-body text-slate-600 lg:-mt-8 lg:mb-14">
-            ASSOCADS is new, and its registration is in progress. These are
+            ASSOCADS is new, and most of its work is still planned. These are
             plans, each part of one of our programmes. None has started yet.
           </p>
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">

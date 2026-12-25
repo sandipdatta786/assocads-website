@@ -18,7 +18,7 @@ type CallToActionProps = {
 /** The closing band reused at the bottom of pages. */
 export function CallToAction({
   title = "Be part of ASSOCADS from the start",
-  text = "Membership opens after registration. Register your interest now and we will tell you when it does.",
+  text = "Membership opening dates will be announced. Register your interest now and we will tell you when it opens.",
   primary = { label: "Register your interest", href: site.joinLink.href },
   secondary = { label: "Partner with us", href: "/partner" },
   tone = "tint",
