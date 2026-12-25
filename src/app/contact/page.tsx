@@ -58,6 +58,10 @@ export default function Page() {
   const details: { term: string; value: ReactNode }[] = [
     { term: "Email", value: setting(contact.email, (v) => `mailto:${v}`) },
     {
+      term: "Membership",
+      value: setting(contact.membershipEmail, (v) => `mailto:${v}`),
+    },
+    {
       term: "Phone",
       value: setting(contact.phone, (v) => `tel:${v.replace(/\s/g, "")}`),
     },

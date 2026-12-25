@@ -89,6 +89,8 @@ export const site = {
 
   contact: {
     email: "admin@assocads.org",
+    /** For questions about membership, applications and fees. */
+    membershipEmail: "membership@assocads.org",
     phone: "+91 80179 90814",
     dataProtectionEmail: "admin@assocads.org",
     /** How soon we aim to reply, as the founders decide it, for example "within five working days". */
