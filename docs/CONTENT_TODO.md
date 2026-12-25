@@ -30,7 +30,7 @@ Run `pnpm content:check` for the current list with line numbers. Add one line he
 
 ### Organisation settings: `src/config/site.ts`
 
-- [ ] `src/config/site.ts` · registered office address in West Bengal (`legal.registeredOffice`)
+- [x] `src/config/site.ts` · registered office address in West Bengal (`legal.registeredOffice`). From the trust deed, clause 1(b) (Memorandum of Trust).
 - [ ] `src/config/site.ts` · public contact email address (`contact.email`)
 - [ ] `src/config/site.ts` · public phone number, if any (`contact.phone`)
 - [ ] `src/config/site.ts` · email address for data protection requests (`contact.dataProtectionEmail`)
