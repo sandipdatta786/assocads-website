@@ -62,7 +62,8 @@ export const site = {
     status: "pending" as LegalStatus,
     registrationNumber: "",
     registrationDate: "",
-    registeredOffice: "Kolkata, West Bengal (full postal address to follow)",
+    registeredOffice:
+      "83, Shyama Prasad Mukherjee Road, Devi Market, 5th Floor, Kolkata 700026, West Bengal",
     taxExemption: {
       twelveAB: "not-applied" as ExemptionStatus,
       eightyG: "not-applied" as ExemptionStatus,
